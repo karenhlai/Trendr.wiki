@@ -1,7 +1,7 @@
 Welcome to the Tumblr-Fullstack-Project wiki!
 
 Database Schema 
-<br>
+<br><br>
 **Users**
 
 |  column name  | data type |          details          |
@@ -28,7 +28,7 @@ Database Schema
 
 
 <br><br>
-**Notes (likes) **
+**Notes**
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
