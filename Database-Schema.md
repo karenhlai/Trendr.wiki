@@ -17,9 +17,6 @@
 * index on ```session_token, unique: true```
 
 
-aud, vid, photo, no col(seed)
-rails association, 
-
 <br><br>
 ## ```posts``` 
 
