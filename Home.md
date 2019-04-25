@@ -16,7 +16,7 @@ Database Schema
 
 
 <br><br>
-**Posts**
+**Posts** (add type - text, link, photo)
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
@@ -28,7 +28,7 @@ Database Schema
 
 
 <br><br>
-**Notes**
+**Notes** 
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
@@ -37,3 +37,11 @@ Database Schema
 | post_id     | string    | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+
+
+Followers table (joins) user can have many followers, and many followees (self-join)
+follower id
+followee id (ref user table)
+
+has many - has many association
