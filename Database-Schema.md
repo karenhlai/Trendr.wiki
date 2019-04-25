@@ -64,6 +64,6 @@
 
 * followers is a self-joins table (has-many to has-many)
 * ```[:followees_id, :followers_id]``` references users
-* ```followees_id``` references users a user is following
+* ```followees_id``` references users that the user is following
 * ```followers_id``` references users that are following the user
 
