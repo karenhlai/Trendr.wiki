@@ -17,6 +17,8 @@
 * index on ```session_token, unique: true```
 
 
+aud, vid, photo, no col(seed)
+rails association, 
 
 <br><br>
 ## ```posts``` 
@@ -25,7 +27,9 @@
 |------------------|-----------|--------------------------------|
 | ```id```         | integer   | not null, primary key          |
 | ```type```       | string    | not null                       |
-| ```body```       | text      | not null                       |
+| ```text```       | text      | null                           |
+| ```link```       | string    | null                           |
+| ```photo```      | string    | null                           |
 | ```author_id```  | string    | not null, indexed, foreign key |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
