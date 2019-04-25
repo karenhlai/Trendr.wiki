@@ -54,11 +54,19 @@ rails association,
 * ```post_id``` references posts
 * index on ```[:user_id, :post_id], unique: true```
 
+<br><br>
+## ```followers```
 
+| column_name        | data_type | details                        |
+|--------------------|-----------|--------------------------------|
+| ```id```           | integer   | not null, primary key          |
+| ```followees_id``` | string    | not null, indexed, foreign key |
+| ```followers_id``` | string    | not null, indexed, foreign key |
+| ```created_at```   | datetime  | not null                       |
+| ```updated_at```   | datetime  | not null                       |
 
-To Do: 
-Followers table (joins) user can have many followers, and many followees (self-join)
-follower id
-followee id (ref user table)
+* followers is a self-joins table (has-many to has-many)
+* ```[:followees_id, :followers_id]``` references users
+* ```followees_id``` references users a user is following
+* ```followers_id``` references users that are following the user
 
-has many - has many associations
