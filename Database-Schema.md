@@ -1,7 +1,5 @@
 
 ## Database Schema
-
-
 <br><br>
 ## ```users```
 
