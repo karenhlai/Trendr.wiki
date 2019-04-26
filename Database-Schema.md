@@ -26,7 +26,7 @@
 | ```type```       | string    | not null                       |
 | ```text```       | text      | null                           |
 | ```link```       | string    | null                           |
-| ```photo```      | string    | null                           |
+| ```quote```      | string    | null                           |
 | ```author_id```  | string    | not null, indexed, foreign key |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
@@ -57,8 +57,8 @@
 | column_name        | data_type | details                        |
 |--------------------|-----------|--------------------------------|
 | ```id```           | integer   | not null, primary key          |
-| ```followees_id``` | string    | not null, indexed, foreign key |
-| ```followers_id``` | string    | not null, indexed, foreign key |
+| ```followees_id``` | integer   | not null, indexed, foreign key |
+| ```followers_id``` | integer   | not null, indexed, foreign key |
 | ```created_at```   | datetime  | not null                       |
 | ```updated_at```   | datetime  | not null                       |
 
