@@ -36,7 +36,7 @@
 * ```type``` has: text, photo, quote, link, chat, audio, video 
 
 <br><br>
-## ```notes```
+## ```likes```
 
 | column_name      | data_type | details                        |
 |------------------|-----------|--------------------------------|
@@ -46,7 +46,6 @@
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
-* notes are similar to likes
 * ```user_id``` references users
 * ```post_id``` references posts
 * index on ```[:user_id, :post_id], unique: true```
