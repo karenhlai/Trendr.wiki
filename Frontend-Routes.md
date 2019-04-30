@@ -4,6 +4,7 @@ Components are organized in the following:
 * ```App``` 
   * ```NavBar``` 
   * ```Main```
+  * ```Footer```
 
 
 The following routes, defined within ```App```, will render components below ```NavBar```.
