@@ -1,4 +1,4 @@
-<...>, a Twitter clone, is a social media application that allows users to publicly share posts that can be viewed and liked by other users.
+<...>, a Tumblr clone, is a social media application that allows users to follow other users, and publicly share posts that can be viewed and liked by other users.
 
 ### 1. Hosting on Heroku (04/03/2018)
 ### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
