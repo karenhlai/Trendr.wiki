@@ -5,6 +5,7 @@
 
 ### ```users```
 * ```GET /api/users``` - returns the user information of displayed posts for the User feed feature
+* ```GET /api/users/:user_id``` - returns a specific user for displayed post in the User feed
 * ```POST /api/users``` - sign up
 
 ### ```session```
