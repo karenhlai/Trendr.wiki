@@ -10,7 +10,7 @@ The following routes, defined within ```App```, will render components below ```
 
 * ```/```
    * ```Splash```
-* ```/login```
+* ```/signin```
    * ```SessionForm```
 * ```/signup```
    * ```SessionForm```
