@@ -12,12 +12,12 @@
 * ```DELETE``` ```/api/session``` - sign out
 
 ### ```posts```
-* ```GET``` ```/api/chirps``` - returns relevant posts (filtered by data/params)
-* ```GET``` ```/api/chirps/:id``` - returns post
-* ```POST``` ```/api/chirps``` - creates a post
-* ```PATCH``` ```/api/chirps/:id``` - edit a post
-* ```DELETE``` ```/api/chirps/:id``` - remove a post
+* ```GET``` ```/api/posts``` - returns relevant posts (filtered by data/params)
+* ```GET``` ```/api/posts/:id``` - returns post
+* ```POST``` ```/api/posts``` - creates a post
+* ```PATCH``` ```/api/posts/:id``` - edit a post
+* ```DELETE``` ```/api/posts/:id``` - remove a post
 
 ### ```likes```
-* ```POST``` ```/api/chirps/:chirp_id/likes``` - like a post
-* ```DELETE``` /api/chirps/:chirp_id/likes``` - unlike a post
+* ```POST``` ```/api/posts/:post_id/likes``` - like a post
+* ```DELETE``` /api/posts/:post_id/likes``` - unlike a post
