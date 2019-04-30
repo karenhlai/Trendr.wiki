@@ -6,7 +6,7 @@ Components are organized in the following:
   * ```Main```
 
 
-The following routes, defined within ```App```, will render components after ```NavBar```.
+The following routes, defined within ```App```, will render components below ```NavBar```.
 
 * ```/```
    * ```Splash```
