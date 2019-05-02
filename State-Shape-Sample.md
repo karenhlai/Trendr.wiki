@@ -9,7 +9,7 @@
       },
       2: {
         id: 2,
-        body: "Cats are favorite pets.",
+        body: "Cats are my favorite pets.",
         authorId: 25,
       },
       3: {
@@ -21,7 +21,7 @@
     users: {
       11: {
         id: 11,
-        username: "Splashzone",
+        username: "newUser",
         authoredPostIds: [1, 3],        
       },
       25: {
