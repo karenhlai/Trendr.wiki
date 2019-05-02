@@ -5,8 +5,8 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to sample the site
 * Users can't use certain features without logging in (creating posts & likes)
-* Users can view a list posts of from users they are following
 ### 3. Posts (04/06/2018, 2 days)
+* Logged in users can view posts from users they are following on their dashboard
 * Logged in users can create posts
 * Logged in users can edit own posts
 * Logged in users can delete own posts
