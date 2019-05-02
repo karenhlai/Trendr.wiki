@@ -24,16 +24,16 @@
 |------------------|-----------|--------------------------------|
 | ```id```         | integer   | not null, primary key          |
 | ```type```       | string    | not null                       |
-| ```text```       | text      | null                           |
-| ```link```       | string    | null                           |
-| ```quote```      | string    | null                           |
+| ```title```      | string    |                                |
+| ```body```       | text      |                                |
 | ```author_id```  | string    | not null, indexed, foreign key |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
 * ```author_id``` references ```users```
 * ```index``` on ```author_id```
-* ```type``` has: text, photo, quote, link, chat, audio, video 
+* ```type``` has: text, photo, quote, link, chat, audio, video
+* ```photo, audio, video``` media types will be AWS url links that will render in body
 
 <br><br>
 ## ```notes```
