@@ -26,7 +26,7 @@
 | ```type```       | string    | not null                       |
 | ```title```      | string    |                                |
 | ```body```       | text      |                                |
-| ```author_id```  | string    | not null, indexed, foreign key |
+| ```author_id```  | integer   | not null, indexed, foreign key |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
