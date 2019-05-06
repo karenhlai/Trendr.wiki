@@ -31,7 +31,7 @@
 
 * ```author_id``` references ```users```
 * ```index``` on ```author_id```
-* type of posts include: text, photo, quote, link, chat, audio, video
+* types of posts include: text, photo, quote, link, chat, audio, video
 * ```photo, audio, video``` media types will be associated AWS url links
 
 <br><br>
