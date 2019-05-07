@@ -23,15 +23,16 @@
 | column_name      | data_type | details                        |
 |------------------|-----------|--------------------------------|
 | ```id```         | integer   | not null, primary key          |
-| ```title```      | string    | not null                       |
-| ```body```       | text      | not null                       |
+| ```type```       | string    | not null                       |
+| ```title```      | string    |                                |
+| ```body```       | text      |                                |
 | ```author_id```  | integer   | not null, indexed, foreign key |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
 * ```author_id``` references ```users```
 * ```index``` on ```author_id```
-* types of posts include: text, photo, quote, link, chat, audio, video
+* ```type``` of posts include: text, photo, quote, link, chat, audio, video
 * ```photo, audio, video``` media types will be associated AWS url links
 
 <br><br>
